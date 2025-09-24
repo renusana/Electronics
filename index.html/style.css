@@ -1,0 +1,73 @@
+body {
+    box-sizing: border-box !important;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-bg {
+    background-color: rgb(38, 75, 82) !important;
+}
+
+.green {
+    background-color: rgb(38, 75, 82) !important;
+}
+
+/*Hover underline effect*/
+.navbar-nav .nav-link:hover {
+    text-decoration: underline !important;
+    color: rgb(228, 215, 34) !important;
+}
+
+/*Hover effect for icons*/
+.nav-link i {
+    transition: color 0.3s, transform 0.3s !important;
+}
+
+.nav-link:hover i {
+    color: rgb(228, 215, 34) !important;
+    transform: scale(1.2) !important;
+    /*Zoom effect*/
+}
+
+.box {
+    background-color: rgb(38, 75, 82) !important;
+}
+
+
+.about1 {
+    background: linear-gradient(to left, rgb(36, 66, 71), gray, white) !important;
+}
+
+.about2 {
+    background: linear-gradient(to right, rgb(36, 66, 71), gray, white) !important;
+}
+
+.about3 {
+    background: linear-gradient(to left, rgb(36, 66, 71), gray, white) !important;
+}
+
+.about4 {
+    background: linear-gradient(to right, rgb(36, 66, 71), gray, white) !important;
+}
+
+.about5 {
+    background: linear-gradient(to left, rgb(36, 66, 71), gray, white) !important;
+}
+
+.shop {
+    background-color: rgb(12, 64, 80) !important;
+}
+
+.shadow-top-left {
+    box-shadow: -13px -13px 17px rgb(38, 75, 82) !important;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.shadow-bottom-right {
+    box-shadow: 13px 13px 19px rgb(38, 75, 82) !important;
+}
+
+.image {
+    background-color: rgb(191, 196, 95) !important;
+}
